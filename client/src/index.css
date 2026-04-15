@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: #f0f2f5;
+    color: #0F172A;
+    -webkit-font-smoothing: antialiased;
+  }
+  ::-webkit-scrollbar { width: 6px; height: 6px; }
+  ::-webkit-scrollbar-track { background: #f1f5f9; }
+  ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+  ::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-brand text-white font-bold py-2.5 px-5 rounded-lg hover:bg-brand-dark transition-colors duration-200 text-sm;
+  }
+  .btn-outline {
+    @apply border border-brand text-brand-dark font-bold py-2.5 px-5 rounded-lg hover:bg-brand hover:text-white transition-colors duration-200 text-sm bg-brand-light;
+  }
+  .btn-dark {
+    @apply bg-ink text-white font-bold py-2.5 px-5 rounded-lg hover:bg-ink-2 transition-colors duration-200 text-sm;
+  }
+  .card {
+    @apply bg-white rounded-xl border border-slate-200 shadow-sm;
+  }
+  .input-field {
+    @apply w-full px-3 py-2.5 border border-slate-300 rounded-lg text-sm font-medium outline-none focus:border-brand focus:ring-2 focus:ring-orange-100 transition-all;
+  }
+  .badge {
+    @apply text-xs font-bold px-2 py-0.5 rounded uppercase tracking-wide;
+  }
+  .section-title {
+    @apply text-2xl font-extrabold text-ink tracking-tight;
+  }
+}
+
+/* Slick carousel fixes */
+.slick-dots li button:before { color: #F97316 !important; }
+.slick-dots li.slick-active button:before { color: #F97316 !important; }
